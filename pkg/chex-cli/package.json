@@ -26,14 +26,15 @@
   "license": "MIT",
   "scripts": {
     "clean": "rm -rf coverage",
-    "test": "c8 ava"
+    "snaps": "c8 node --test --test-update-snapshots test/*.test.js",
+    "test": "c8 node --test test/*.test.js"
   },
   "dependencies": {
     "@cto.af/chex": "3.0.4",
     "commander": "~15.1.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "execa": "^10.2.1"
   },
   "engines": {

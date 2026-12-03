@@ -13,8 +13,8 @@
   },
   "scripts": {
     "lint": "eslint .",
-    "test": "c8 ava",
-    "snaps": "c8 ava --update-snapshots",
+    "test": "c8 node --test pkg/*/test/*.test.js",
+    "snaps": "c8 --test --test-update-snapshots pkg/*/test/*.test.js",
     "build": "pnpm --filter '@cto.af/*' --if-present -r build",
     "clean": "rm -rf coverage && pnpm run --filter '@cto.af/*' --if-present -r clean",
     "version": "monopub version && pnpm i -r --lockfile-only && git add pnpm-lock.yaml",
@@ -31,15 +31,14 @@
     "@cto.af/eslint-config": "^7.0.6",
     "@cto.af/monopub": "^2.0.2",
     "@cto.af/ncurc": "^0.0.3",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "ava": "^8.4.0",
     "eslint": "^10.15.0",
     "eslint-plugin-ava": "^18.0.0",
     "superc8": "^12.7.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
-  "packageManager": "pnpm@12.22.0",
+  "packageManager": "pnpm@12.23.0",
   "engines": {
     "node": ">=22"
   }
