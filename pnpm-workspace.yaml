@@ -1,8 +1,6 @@
 packages:
   - pkg/*
 linkWorkspacePackages: true
-minimumReleaseAgeExclude:
-  - '@cto.af/eslint-config@7.0.6'
 overrides:
-  glob: ~14.0.6
-  minimatch: ~11.0.9
+  glob: ~15.0.0
+  minimatch: ~11.0.10

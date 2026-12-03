@@ -1,0 +1,11 @@
+exports[`less as pager 1`] = `
+"00000000  66 6f 6f                                          |foo|\\n00000003 Total"
+`;
+
+exports[`no pager 1`] = `
+"00000000  66 6f 6f                                          |foo|\\n00000003 Total"
+`;
+
+exports[`stdin 1`] = `
+"00000000  66 6f 6f                                          |foo|\\n00000003 Total"
+`;
