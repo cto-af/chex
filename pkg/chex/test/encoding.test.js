@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {utf8decode} from '../lib/encoding.js';
 
-test('utf8decode', t => {
+test('utf8decode', () => {
   const s = new Uint8Array([
     0x61, // 'a'
     0x00, // Null

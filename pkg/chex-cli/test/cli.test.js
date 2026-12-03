@@ -21,7 +21,7 @@ test('less as pager', async t => {
   t.assert.snapshot(stdout);
 });
 
-test('multiple files', async t => {
+test('multiple files', async () => {
   const {stdout} = await execa(bin, [pkg, pkg], {node: true});
   assert(stdout.includes(pkg));
 });
