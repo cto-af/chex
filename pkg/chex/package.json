@@ -26,10 +26,10 @@
   "author": "Joe Hildebrand <joe-github@cursive.net>",
   "license": "MIT",
   "dependencies": {
-    "@cto.af/utils": "~2.0.1"
+    "@cto.af/utils": "~2.1.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.12"
   },
   "engines": {
     "node": ">=22"

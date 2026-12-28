@@ -34,7 +34,7 @@
     "commander": "~15.1.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "execa": "^10.2.1"
   },
   "engines": {
